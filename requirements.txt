@@ -15,6 +15,7 @@ cycler==0.12.1
 darts==0.35.0
 debugpy==1.8.14
 decorator==5.2.1
+et_xmlfile==2.0.0
 executing==2.2.0
 filelock==3.18.0
 fonttools==4.58.0
@@ -60,6 +61,7 @@ nvidia-cusparselt-cu12==0.6.3
 nvidia-nccl-cu12==2.26.2
 nvidia-nvjitlink-cu12==12.6.85
 nvidia-nvtx-cu12==12.6.77
+openpyxl==3.1.5
 packaging==25.0
 pandas==2.2.3
 parso==0.8.4
