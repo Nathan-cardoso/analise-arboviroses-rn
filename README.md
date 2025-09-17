@@ -23,7 +23,7 @@ A estrutura de pastas do repositório está organizada da seguinte forma:
   <li><a href="https://github.com/Nathan-cardoso/analise-arboviroses-rn/tree/main/src">src</a> – pasta que contém todos os códigos.</li>
 </ul>
 
-Na pasta raiz, você encontra um script com a análise das séries temporais, incluindo uma visão sobre os dados ao longo do tempo, média móvel e sazonalidade, além do arquivo <a href="">requirements.txt</a>, onde estão armazenadas todas as dependências do projeto.  
+Na pasta raiz, você encontra um script com a análise das séries temporais, incluindo uma visão sobre os dados ao longo do tempo, média móvel e sazonalidade, além do arquivo <a href="https://github.com/Nathan-cardoso/analise-arboviroses-rn/blob/main/requirements.txt">requirements.txt</a>, onde estão armazenadas todas as dependências do projeto e o artigo científico produzido diante essa análise.  
 
 ---
 
